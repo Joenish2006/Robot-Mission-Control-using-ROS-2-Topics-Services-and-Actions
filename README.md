@@ -1,6 +1,6 @@
-# ROS 2 Humble: topics, services and actions
+# Robot Mission Control using ROS 2 Topics, Services and Actions
 
-A small ROS 2 Humble workspace that shows all three ROS 2 communication types, first with
+A ROS 2 Humble workspace that shows all three ROS 2 communication types, first with
 standard message types and then with custom interfaces.
 
 ## Packages
