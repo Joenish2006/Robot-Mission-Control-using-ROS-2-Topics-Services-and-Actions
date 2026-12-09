@@ -1,0 +1,10 @@
+# Goal
+float64 target
+---
+# Result
+float64 final_position
+string message
+---
+# Feedback
+float64 current_position
+float64 distance_left

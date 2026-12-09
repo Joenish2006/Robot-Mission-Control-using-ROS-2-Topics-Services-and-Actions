@@ -1,0 +1,12 @@
+# Only the topic/service/action workspace is tracked; everything else here is ignored.
+/*
+!/.gitignore
+!/README.md
+!/docker/
+!/src/
+/src/*
+!/src/robot_interfaces/
+!/src/topic_service_action/
+/src/topic_service_action/topic_service_action/robot_
+__pycache__/
+*.pyc
